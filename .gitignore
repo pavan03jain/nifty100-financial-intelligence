@@ -1,0 +1,13 @@
+# Environments
+venv/
+.env
+
+# Cache and temporary files
+__pycache__/
+.pytest_cache/
+
+# Databases (Optional: keep this out of version control)
+db/*.db
+
+# OS generated files
+.DS_Store
